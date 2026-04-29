@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eudaimonia | Our Philosophy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background-color: #fcfaf7; color: #1a1a1a; overflow-x: hidden; }
+        h1, h2, h3 { font-family: 'Cormorant Garamond', serif; }
+        
+        .accent { color: #b8964d; } /* Elegant Gold */
+
+        /* HEADER HERO */
+        .hero-about { 
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('austria1.jpg'); 
+            height: 60vh; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center;
+            color: white; 
+            background-size: cover;
+            background-attachment: fixed; /* Parallax Effect */
+            background-position: center;
+        }
+
+        /* VALUE CARDS */
+        .value-card {
+            background: white;
+            padding: 40px 20px;
+            border-radius: 0;
+            border: 1px solid #eee;
+            transition: all 0.4s ease;
+            height: 100%;
+        }
+        .value-card:hover {
+            box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+            border-color: #b8964d;
+            transform: translateY(-10px);
+        }
+        .value-card i { font-size: 2.5rem; color: #b8964d; margin-bottom: 20px; display: block; }
+
+        /* QUOTE SECTION */
+        .quote-section {
+            background-color: #02111d;
+            color: #f9f7f2;
+            padding: 80px 0;
+        }
+        .quote-box {
+            border-left: 2px solid #b8964d;
+            padding-left: 30px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* DECORATIVE IMAGES */
+        .img-story {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 100px 0 100px 0; /* Creative shape */
+        }
+
+        footer { border-top: 1px solid #eee; margin-top: 50px; background: #fff; }
+    </style>
+</head>
+<body>
+
+    <header class="hero-about text-center">
+        <div class="container">
+            <span class="text-uppercase ls-2 mb-3 d-block" style="letter-spacing: 5px;">Discover the meaning</span>
+            <h1 class="display-1 fw-bold">Eudaimonia</h1>
+            <p class="fs-4 italic" style="font-family: 'Cormorant Garamond';">"The fulfillment of traveling with soul"</p>
+            <div class="mt-4">
+                <a href="index.html" class="btn btn-outline-light rounded-pill px-5 py-2">Go Back</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="container py-5 mt-5">
+        <div class="row align-items-center g-5">
+            <div class="col-md-6">
+                <h2 class="display-4 mb-4">Our <span class="accent">Essence</span></h2>
+                <p class="lead">We are not a travel agency. We are artisans of transformative experiences.</p>
+                <p>At <strong>Eudaimonia</strong>, we understand that the world is not known only with the eyes, but with the spirit. Our mission is to guide you to corners of Europe where time seems to stand still: from the silent peaks of the Alps to the Norwegian fjords that whisper ancient legends.</p>
+                <p>We were born for those looking for something more than a photo; for those seeking a moment of clarity, a necessary pause, and the blossoming of their own happiness.</p>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="suiza2.jpg" class="img-story shadow-lg" alt="Our philosophy">
+            </div>
+        </div>
+    </section>
+
+    <section class="quote-section text-center my-5">
+        <div class="container">
+            <div class="quote-box text-start">
+                <p class="h2 fw-light italic">"Eudaimonia is not just fleeting joy; it is the profound satisfaction of living a life with purpose, surrounded by the beauty of the world."</p>
+                <footer class="blockquote-footer mt-3 text-white-50">Aristotle & Our Vision</footer>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5">
+        <h2 class="text-center display-5 mb-5">What <span class="accent">drives us</span></h2>
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="value-card">
+                    <i class="bi bi-compass"></i>
+                    <h4>Purpose</h4>
+                    <p class="small text-muted">Each itinerary is designed to feed the soul and encourage the traveler's personal growth.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="value-card">
+                    <i class="bi bi-gem"></i>
+                    <h4>Exclusivity</h4>
+                    <p class="small text-muted">We run away from mass tourism. We take you to secret places where nature is still untouched.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="value-card">
+                    <i class="bi bi-stars"></i>
+                    <h4>Fulfillment</h4>
+                    <p class="small text-muted">We don't measure success in miles traveled, but in the peace found at each final destination.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5">
+        <div class="container text-center">
+            <p class="mb-2 accent fw-bold">Eudaimonia Travel Experiences</p>
+            <p class="text-muted small">“Where the journey ends, the transformation begins.”</p>
+            <hr class="w-25 mx-auto">
+            <p class="small text-muted mt-4">Designed with ❤️ by <strong>Rocío Castellano Amores</strong></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

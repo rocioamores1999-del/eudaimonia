@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailandia | Eudaimonia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <style>
+        :root {
+            --dorado-thai: #b8860b;
+            --verde-selva: #1e3932;
+            --fondo-thai: #fcfaf2;
+        }
+
+        body { font-family: 'Segoe UI', sans-serif; color: #333; background-color: #fff; }
+
+        /* Cabecero con imagen tailandia1.jpg */
+        .hero-pais { 
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('tailandia1.jpg'); 
+            background-size: cover; 
+            background-position: center;
+            height: 50vh; /* Aumentado un poco para que quepa bien el botón */
+            display: flex; 
+            flex-direction: column;
+            align-items: center; 
+            justify-content: center;
+            color: white; 
+            border-radius: 0 0 50px 50px;
+            text-shadow: 2px 2px 15px rgba(0,0,0,0.7);
+        }
+
+        .hero-pais h1 { font-size: 5.5rem; font-weight: bold; margin-bottom: 0; }
+        .hero-pais p { font-size: 1.6rem; font-weight: 300; letter-spacing: 1px; }
+
+        /* Estilo para el botón de volver */
+        .btn-volver {
+            border: 2px solid white;
+            color: white;
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 50px;
+            transition: 0.3s;
+            font-weight: 600;
+            margin-top: 15px;
+            background: rgba(0,0,0,0.2);
+        }
+        .btn-volver:hover {
+            background: white;
+            color: var(--verde-selva);
+        }
+
+        .frase-inspiracional {
+            max-width: 850px;
+            margin: 35px auto;
+            text-align: center;
+            font-style: italic;
+            color: #555;
+            font-size: 1.15rem;
+            line-height: 1.6;
+        }
+
+        /* Imágenes y Video */
+        .carousel-item img { height: 420px; object-fit: cover; border-radius: 25px; }
+        .video-container { 
+            max-width: 480px; 
+            margin: 0 auto; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15); 
+        }
+
+        /* Actividades */
+        .lugar-item { margin-bottom: 20px; border-bottom: 1px solid #f0f0f0; padding-bottom: 12px; }
+        .lugar-item strong { color: var(--dorado-thai); display: block; font-size: 1.15rem; margin-bottom: 4px; }
+
+        /* Columna Derecha */
+        .cta-box { 
+            background: var(--fondo-thai); padding: 35px; border-radius: 35px; 
+            border: 1px solid #e5d5b0; position: sticky; top: 20px;
+        }
+
+        .tabla-precios { background: white; border-radius: 15px; overflow: hidden; margin-bottom: 25px; }
+        .tabla-precios thead { background: var(--verde-selva); color: white; }
+        .tabla-precios td, .tabla-precios th { padding: 12px; text-align: center; }
+
+        .lista-incluye { list-style: none; padding: 0; margin: 20px 0; }
+        .lista-incluye li { margin-bottom: 12px; display: flex; align-items: center; font-size: 0.95rem; }
+        .lista-incluye i { color: var(--dorado-thai); margin-right: 12px; font-size: 1.1rem; }
+
+        .btn-enviar { 
+            background: var(--verde-selva); color: white; border-radius: 50px; 
+            padding: 14px; width: 100%; border: none; font-weight: bold; 
+            transition: 0.3s ease;
+        }
+        .btn-enviar:hover { background: #0c1a16; transform: scale(1.02); }
+    </style>
+</head>
+<body>
+
+    <header class="hero-pais text-center">
+        <div class="container">
+            <h1>Tailandia</h1>
+            <p>La Tierra de las Sonrisas</p>
+            <a href="index.html" class="btn-volver">
+                <i class="bi bi-house-heart me-2"></i>Volver al Inicio
+            </a>
+        </div>
+    </header>
+
+    <div class="container mt-2">
+        <div class="frase-inspiracional">
+            "Desde los templos dorados de Bangkok hasta las aguas turquesas de sus islas, Tailandia es un viaje para los sentidos. Un lugar donde la espiritualidad de los monjes convive con mercados flotantes y selvas indómitas."
+        </div>
+
+        <div class="row g-5 pb-5">
+            <div class="col-lg-7">
+                <h2 class="mb-4"><i class="bi bi-compass-fill me-2"></i>Aventuras Exóticas</h2>
+                <div class="mb-5">
+                    <div class="lugar-item">
+                        <strong>Templos Sagrados de Chiang Mai</strong>
+                        <span>Descubre la paz del norte visitando los templos milenarios rodeados de montañas y selva.</span>
+                    </div>
+                    <div class="lugar-item">
+                        <strong>Paraíso en las Islas Phi Phi</strong>
+                        <span>Navega en "long tail" por aguas de cristal y relájate en arenas blancas de ensueño.</span>
+                    </div>
+                    <div class="lugar-item">
+                        <strong>Caos Mágico en Bangkok</strong>
+                        <span>Saborea el mejor Street Food del mundo y maravíllate con el resplandor del Gran Palacio.</span>
+                    </div>
+                </div>
+
+                <div id="thaiCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+                    <div class="carousel-inner shadow-lg">
+                        <div class="carousel-item active"><img src="tailandia1.jpg" class="d-block w-100" alt="Tailandia 1"></div>
+                        <div class="carousel-item"><img src="tailandia2.jpeg" class="d-block w-100" alt="Tailandia 2"></div>
+                        <div class="carousel-item"><img src="tailandia3.jpg" class="d-block w-100" alt="Tailandia 3"></div>
+                        <div class="carousel-item"><img src="tailandia4.jpg" class="d-block w-100" alt="Tailandia 4"></div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#thaiCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#thaiCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+
+                <div class="text-center">
+                    <p class="small text-uppercase fw-bold text-muted mb-3">Esencia de Siam</p>
+                    <div class="video-container mb-5">
+                        <video controls width="100%">
+                            <source src="tailandia1.mp4" type="video/mp4">
+                            Tu navegador no soporta video.
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="cta-box shadow-sm">
+                    <h4 class="mb-4 text-center">Planes y Tarifas</h4>
+                    
+                    <table class="table tabla-precios align-middle">
+                        <thead>
+                            <tr>
+                                <th>Viajeros</th>
+                                <th>Total</th>
+                                <th>Hijos Gratis</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1 Persona</td><td>1.650 €</td><td>-</td></tr>
+                            <tr><td>2 Personas</td><td>2.900 €</td><td>1 hijo</td></tr>
+                            <tr><td>3 Personas</td><td>4.200 €</td><td>2 hijos</td></tr>
+                            <tr><td>4 Personas</td><td>5.500 €</td><td>2 hijos</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h5 class="h6 fw-bold mt-4"><i class="bi bi-award-fill me-2"></i>INCLUIDO EN TU AVENTURA</h5>
+                    <ul class="lista-incluye">
+                        <li><i class="bi bi-airplane"></i> Vuelos internacionales y vuelos internos.</li>
+                        <li><i class="bi bi-brightness-high"></i> Desayunos y cenas (Gastronomía local).</li>
+                        <li><i class="bi bi-map"></i> Guía privado de habla hispana en los templos.</li>
+                        <li><i class="bi bi-droplet"></i> Excursión en barco privado por las islas.</li>
+                        <li><i class="bi bi-shield-plus"></i> Seguro de viaje con cobertura médica total.</li>
+                    </ul>
+
+                    <div class="mt-4 border-top pt-3">
+                        <h5 class="h6 fw-bold mb-3 text-uppercase">Consulta disponibilidad</h5>
+                        <form>
+                            <input type="email" class="form-control rounded-pill mb-2 p-3" placeholder="Tu Gmail personal" required>
+                            <textarea class="form-control rounded-4 mb-3" rows="2" placeholder="¿Tienes alguna preferencia de islas o playas?"></textarea>
+                            <button type="submit" class="btn-enviar">RESERVAR MI AVENTURA</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-4 border-top">
+        <p class="text-muted small">Eudaimonia Concept | Diseñado por Rocío Castellano Amores | 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

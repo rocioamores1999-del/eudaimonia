@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Eudaimonia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --dorado: #d4af37;
+            --fondo-claro: #fdfaf5;
+            --texto-suave: #5a5a5a;
+        }
+
+        body { 
+            font-family: 'Montserrat', sans-serif; 
+            background-color: var(--fondo-claro); 
+            color: var(--texto-suave); 
+        }
+
+        h1, h3, h5 { font-family: 'Cormorant Garamond', serif; color: #333; }
+
+        .accent { color: var(--dorado); }
+
+        /* Tarjeta de contacto más limpia */
+        .contact-card { 
+            background: white; 
+            border: none; 
+            border-radius: 30px; 
+            padding: 40px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+        }
+
+        /* Inputs elegantes */
+        .form-control { 
+            background: #f9f9f9; 
+            border: 1px solid #eee; 
+            border-radius: 12px; 
+            color: #333; 
+            margin-bottom: 20px; 
+            padding: 12px 15px;
+        }
+
+        .form-control:focus { 
+            background: white; 
+            border-color: var(--dorado); 
+            box-shadow: 0 0 0 0.25rem rgba(212, 175, 55, 0.1); 
+        }
+
+        .btn-submit { 
+            background: var(--dorado); 
+            color: white; 
+            font-weight: 600; 
+            border-radius: 50px; 
+            padding: 15px 45px; 
+            border: none; 
+            transition: 0.3s; 
+            width: 100%;
+        }
+
+        .btn-submit:hover { 
+            background: #444; 
+            transform: translateY(-3px); 
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .info-box i {
+            background: #fff9eb;
+            padding: 12px;
+            border-radius: 12px;
+            margin-right: 15px;
+        }
+
+        .back-link:hover { color: var(--dorado) !important; }
+    </style>
+</head>
+<body>
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h1 class="display-3 fw-bold">Contacta con <span class="accent">Eudaimonia</span></h1>
+            <p class="fs-5 fw-light">Diseñamos experiencias exclusivas bajo la gestión de <strong>Rocío Castellano Amores</strong></p>
+            <a href="index.html" class="text-muted small text-decoration-none back-link"><i class="bi bi-arrow-left"></i> Volver a la web principal</a>
+        </div>
+
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-5">
+                <h3 class="mb-4 accent fs-2">Nuestra Sede</h3>
+                
+                <div class="d-flex mb-4 info-box align-items-center">
+                    <i class="bi bi-geo-alt fs-4 accent"></i>
+                    <p class="mb-0">Calle Betis, 12<br>41010, <strong>Sevilla</strong>, España</p>
+                </div>
+
+                <div class="d-flex mb-4 info-box align-items-center">
+                    <i class="bi bi-person-badge fs-4 accent"></i>
+                    <p class="mb-0"><strong>Gestión Directa:</strong><br>Rocío Castellano Amores</p>
+                </div>
+
+                <div class="d-flex mb-4 info-box align-items-center">
+                    <i class="bi bi-envelope-at fs-4 accent"></i>
+                    <p class="mb-0">rocio@eudaimoniaconcept.com</p>
+                </div>
+
+                <div class="d-flex mb-4 info-box align-items-center">
+                    <i class="bi bi-telephone fs-4 accent"></i>
+                    <p class="mb-0">+34 600 000 000</p>
+                </div>
+
+                <hr class="my-4 opacity-25">
+                
+                <div class="p-4 bg-white rounded-4 shadow-sm">
+                    <h5 class="mb-2">Horario de Eudaimonia</h5>
+                    <p class="text-muted mb-0 small">Lunes a Viernes: 10:00 - 20:00</p>
+                    <p class="text-muted small">Cita previa disponible los Sábados</p>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="contact-card">
+                    <h3 class="mb-4 text-center">Inicia tu viaje</h3>
+                    <form>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <label class="small text-uppercase fw-bold opacity-75 mb-2">Nombre Completo</label>
+                                <input type="text" class="form-control" placeholder="Ej. Ana García">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="small text-uppercase fw-bold opacity-75 mb-2">Email</label>
+                                <input type="email" class="form-control" placeholder="tu@email.com">
+                            </div>
+                        </div>
+
+                        <label class="small text-uppercase fw-bold opacity-75 mb-2">Destino de Interés</label>
+                        <select class="form-control shadow-none">
+                            <option value="suiza">Suiza</option>
+                            <option value="austria">Austria</option>
+                            <option value="tailandia">Tailandia</option>
+                            <option value="otros">Otros Destinos Exclusivos</option>
+                        </select>
+
+                        <label class="small text-uppercase fw-bold opacity-75 mb-2">Cuéntanos tus sueños de viaje</label>
+                        <textarea class="form-control" rows="4" placeholder="¿Qué experiencia te gustaría vivir?"></textarea>
+
+                        <div class="mt-2">
+                            <button type="submit" class="btn-submit">ENVIAR CONSULTA PERSONALIZADA</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <p class="small text-muted">© 2026 Eudaimonia Concept | Sevilla | Gestión R. Castellano</p>
+        </div>
+    </div>
+</body>
+</html>

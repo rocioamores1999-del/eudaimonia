@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Islandia | Eudaimonia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --morado: #b39cd0;
+            --azul: #87ceeb;
+            --fondo: #fcfcfc;
+        }
+
+        body { font-family: 'Montserrat', sans-serif; color: #444; background-color: var(--fondo); }
+        h1, h2, h3 { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: bold; }
+
+        .hero-pais { 
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('islandia1.jpeg'); 
+            background-size: cover; 
+            background-position: center; 
+            height: 50vh; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center;
+            color: white; 
+            text-align: center;
+            border-radius: 0 0 50px 50px;
+        }
+
+        /* Estilo del botón de volver */
+        .btn-volver {
+            border: 2px solid white;
+            color: white;
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 50px;
+            transition: 0.3s;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 15px;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .btn-volver:hover {
+            background: white;
+            color: var(--morado);
+        }
+
+        /* Imágenes más pequeñas */
+        .img-pequena { 
+            width: 100%; 
+            max-width: 450px; 
+            border-radius: 20px; 
+            margin: 10px auto; 
+            display: block;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .video-wrapper { border-radius: 20px; overflow: hidden; background: #000; max-width: 600px; margin-bottom: 30px; }
+        video { width: 100%; display: block; }
+
+        /* Estilo de lista de lugares */
+        .lugar-item { margin-bottom: 20px; padding-left: 10px; }
+        .lugar-item p { margin-bottom: 5px; font-size: 1.1rem; font-weight: 600; color: #333; }
+        .lugar-item span { font-size: 0.9rem; color: #666; display: block; }
+        .lugar-item i { color: var(--azul); margin-right: 10px; }
+
+        /* Tabla y Sidebar */
+        .sidebar-box { background: white; border-radius: 30px; padding: 30px; border: 1px solid #eee; position: sticky; top: 20px; }
+        .table-precios { border-radius: 15px; overflow: hidden; font-size: 0.9rem; }
+        .table-precios thead { background-color: var(--morado); color: white; }
+
+        .btn-enviar { 
+            background-color: var(--azul); color: white; border-radius: 50px; 
+            padding: 12px; border: none; width: 100%; font-weight: bold; transition: 0.3s;
+        }
+        .btn-enviar:hover { background-color: var(--morado); }
+    </style>
+</head>
+<body>
+
+    <header class="hero-pais">
+        <div class="container">
+            <h1 class="display-3">Islandia</h1>
+            <p class="fs-4">Experiencias Eudaimonia</p>
+            <a href="index.html" class="btn-volver">
+                <i class="bi bi-chevron-left me-2"></i>Volver al Inicio
+            </a>
+        </div>
+    </header>
+
+    <div class="container py-5">
+        <div class="row g-5">
+            <div class="col-lg-7">
+                <h2 class="mb-4">Lugares Mágicos</h2>
+                
+                <div class="mb-5">
+                    <div class="lugar-item">
+                        <p><i class="bi bi-geo-alt-fill"></i> Blue Lagoon</p>
+                        <span>Aguas termales curativas en un entorno volcánico único.</span>
+                    </div>
+                    <div class="lugar-item">
+                        <p><i class="bi bi-geo-alt-fill"></i> Cascada Skógafoss</p>
+                        <span>Una de las caídas de agua más grandes y bellas del sur.</span>
+                    </div>
+                    <div class="lugar-item">
+                        <p><i class="bi bi-geo-alt-fill"></i> Reynisfjara</p>
+                        <span>La famosa playa de arena negra y columnas de basalto.</span>
+                    </div>
+                    <div class="lugar-item">
+                        <p><i class="bi bi-geo-alt-fill"></i> Parque Nacional Thingvellir</p>
+                        <span>Donde las placas tectónicas se separan visiblemente.</span>
+                    </div>
+                </div>
+
+                <h3 class="h4 mb-3">Siente Islandia</h3>
+                <div class="video-wrapper">
+                    <video controls>
+                        <source src="islandia1.mp4" type="video/mp4">
+                        Tu navegador no soporta video.
+                    </video>
+                </div>
+
+                <h3 class="h4 mb-3">Galería Visual</h3>
+                <div class="row">
+                    <div class="col-md-6">
+                        <img src="islandia1.jpeg" class="img-pequena" alt="Islandia 1">
+                    </div>
+                    <div class="col-md-6">
+                        <img src="islandia2.jpeg" class="img-pequena" alt="Islandia 2">
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="sidebar-box shadow-sm">
+                    <h4 class="mb-4 text-center">Tarifas y Reserva</h4>
+                    
+                    <table class="table table-precios align-middle">
+                        <thead>
+                            <tr>
+                                <th>Personas</th>
+                                <th>Precio</th>
+                                <th>Hijos Gratis</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1 Persona</td><td>2.250 €</td><td>-</td></tr>
+                            <tr><td>2 Personas</td><td>4.100 €</td><td>1 hijo</td></tr>
+                            <tr><td>3 Personas</td><td>5.600 €</td><td>2 hijos</td></tr>
+                            <tr><td>4 Personas</td><td>6.800 €</td><td>2 hijos</td></tr>
+                        </tbody>
+                    </table>
+
+                    <div class="mt-5">
+                        <h5 class="h6 fw-bold mb-3">CONTACTA PARA MÁS INFORMACIÓN</h5>
+                        <p class="small text-muted">Déjanos tu Gmail y te enviaremos el dossier completo.</p>
+                        <form>
+                            <div class="mb-3">
+                                <input type="email" class="form-control rounded-pill p-3" placeholder="Tu Gmail personal" required>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control rounded-4" rows="3" placeholder="¿Tienes alguna duda?"></textarea>
+                            </div>
+                            <button type="submit" class="btn-enviar">ENVIAR INFORMACIÓN</button>
+                        </form>
+                    </div>
+
+                    <div class="mt-4 p-3 bg-light rounded-4 text-center">
+                        <p class="small mb-0 italic">"La mejor inversión es el recuerdo de un viaje."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-5 border-top bg-white">
+        <p class="text-muted small mb-0">Eudaimonia Concept | Diseñado por Rocío Castellano Amores | 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

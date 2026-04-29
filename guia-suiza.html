@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suiza | Eudaimonia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    
+    <style>
+        :root {
+            --azul-suiza: #0369a1;
+            --fondo-suiza: #f0f9ff;
+        }
+
+        body { font-family: 'Segoe UI', sans-serif; color: #333; background-color: #fff; }
+
+        /* CABECERO CORREGIDO (Extensión .jpeg) */
+        .hero-pais { 
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('suiza1.jpeg'); 
+            background-size: cover; 
+            background-position: center;
+            height: 45vh; 
+            display: flex; 
+            flex-direction: column;
+            align-items: center; 
+            justify-content: center;
+            color: white; 
+            border-radius: 0 0 50px 50px;
+            text-shadow: 2px 2px 15px rgba(0,0,0,0.7);
+        }
+
+        .hero-pais h1 { font-size: 5.5rem; font-weight: bold; margin-bottom: 0; }
+        .hero-pais p { font-size: 1.6rem; font-weight: 300; letter-spacing: 1px; }
+
+        .frase-inspiracional {
+            max-width: 850px;
+            margin: 35px auto;
+            text-align: center;
+            font-style: italic;
+            color: #555;
+            font-size: 1.15rem;
+            line-height: 1.6;
+        }
+
+        /* Imágenes y Video */
+        .carousel-item img { height: 420px; object-fit: cover; border-radius: 25px; }
+        .video-container { 
+            max-width: 480px; 
+            margin: 0 auto; 
+            border-radius: 20px; 
+            overflow: hidden; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15); 
+        }
+
+        /* Lugares Mágicos (Estilo limpio sin movimiento) */
+        .lugar-item { margin-bottom: 20px; border-bottom: 1px solid #f0f0f0; padding-bottom: 12px; }
+        .lugar-item strong { color: var(--azul-suiza); display: block; font-size: 1.15rem; margin-bottom: 4px; }
+        .lugar-item span { font-size: 1rem; color: #666; }
+
+        /* Columna Derecha */
+        .cta-box { 
+            background: var(--fondo-suiza); padding: 35px; border-radius: 35px; 
+            border: 1px solid #bae6fd; position: sticky; top: 20px;
+        }
+
+        .tabla-precios { background: white; border-radius: 15px; overflow: hidden; margin-bottom: 25px; }
+        .tabla-precios thead { background: var(--azul-suiza); color: white; }
+        .tabla-precios td, .tabla-precios th { padding: 12px; text-align: center; }
+
+        .lista-incluye { list-style: none; padding: 0; margin: 20px 0; }
+        .lista-incluye li { margin-bottom: 12px; display: flex; align-items: center; font-size: 0.95rem; }
+        .lista-incluye i { color: var(--azul-suiza); margin-right: 12px; font-size: 1.1rem; }
+
+        .btn-enviar { 
+            background: var(--azul-suiza); color: white; border-radius: 50px; 
+            padding: 14px; width: 100%; border: none; font-weight: bold; 
+            transition: 0.3s ease;
+        }
+        .btn-enviar:hover { background: #02507d; transform: scale(1.02); }
+    </style>
+</head>
+<body>
+
+    <header class="hero-pais text-center">
+        <div class="container">
+            <h1>Suiza</h1>
+            <p>Donde la tierra toca el cielo</p>
+        </div>
+    </header>
+
+    <div class="container mt-2">
+        <div class="frase-inspiracional">
+            "Suiza no es solo un destino, es la promesa de encontrar la paz entre valles verdes, cumbres eternas y el aroma dulce del chocolate artesanal bajo el cielo más puro de Europa."
+        </div>
+
+        <div class="row g-5 pb-5">
+            <div class="col-lg-7">
+                <h2 class="mb-4"><i class="bi bi-geo-alt-fill me-2"></i>Lugares Mágicos</h2>
+                <div class="mb-5">
+                    <div class="lugar-item">
+                        <strong>El Espejo de Lucerna</strong>
+                        <span>Descubre el puente de madera más antiguo de Europa en un entorno de cuento.</span>
+                    </div>
+                    <div class="lugar-item">
+                        <strong>Lauterbrunnen</strong>
+                        <span>El valle místico que inspiró "El Señor de los Anillos" con sus 72 cascadas.</span>
+                    </div>
+                    <div class="lugar-item">
+                        <strong>Zermatt & Matterhorn</strong>
+                        <span>Vistas directas al pico más icónico del mundo en una aldea libre de coches.</span>
+                    </div>
+                </div>
+
+                <div id="suizaCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+                    <div class="carousel-inner shadow-lg">
+                        <div class="carousel-item active"><img src="suiza1.jpeg" class="d-block w-100" alt="Suiza 1"></div>
+                        <div class="carousel-item"><img src="suiza2.jpg" class="d-block w-100" alt="Suiza 2"></div>
+                        <div class="carousel-item"><img src="suiza3.jpg" class="d-block w-100" alt="Suiza 3"></div>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <p class="small text-uppercase fw-bold text-muted mb-3">La magia de los Alpes en movimiento</p>
+                    <div class="video-container mb-5">
+                        <video controls width="100%">
+                            <source src="suiza1.mp4" type="video/mp4">
+                            Tu navegador no soporta video.
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="cta-box shadow-sm">
+                    <h4 class="mb-4 text-center">Planes y Tarifas</h4>
+                    
+                    <table class="table tabla-precios align-middle">
+                        <thead>
+                            <tr>
+                                <th>Viajeros</th>
+                                <th>Total</th>
+                                <th>Hijos Gratis</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1 Persona</td><td>2.100 €</td><td>-</td></tr>
+                            <tr><td>2 Personas</td><td>3.950 €</td><td>1 hijo</td></tr>
+                            <tr><td>3 Personas</td><td>5.600 €</td><td>2 hijos</td></tr>
+                            <tr><td>4 Personas</td><td>6.900 €</td><td>2 hijos</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h5 class="h6 fw-bold mt-4"><i class="bi bi-patch-check-fill me-2"></i>¿QUÉ INCLUYE TU VIAJE?</h5>
+                    <ul class="lista-incluye">
+                        <li><i class="bi bi-airplane-engines"></i> Vuelos ida y vuelta con maleta de 23kg.</li>
+                        <li><i class="bi bi-egg-fried"></i> Pensión completa: Lo mejor de la cocina alpina.</li>
+                        <li><i class="bi bi-houses"></i> Hoteles Premium con vistas garantizadas.</li>
+                        <li><i class="bi bi-ticket-perforated"></i> Swiss Travel Pass para todo el transporte.</li>
+                        <li><i class="bi bi-shield-lock"></i> Seguro de viaje internacional ampliado.</li>
+                    </ul>
+
+                    <div class="mt-4 border-top pt-3">
+                        <h5 class="h6 fw-bold mb-3">MÁS INFORMACIÓN</h5>
+                        <p class="small text-muted mb-3">Déjanos tu Gmail y te enviaremos el itinerario detallado.</p>
+                        <form>
+                            <input type="email" class="form-control rounded-pill mb-2 p-3" placeholder="Tu Gmail personal" required>
+                            <textarea class="form-control rounded-4 mb-3" rows="2" placeholder="¿Tienes alguna petición especial?"></textarea>
+                            <button type="submit" class="btn-enviar">SOLICITAR PRESUPUESTO</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="text-center py-4 border-top">
+        <p class="text-muted small">Eudaimonia Concept | Diseñado por Rocío Castellano Amores | 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
